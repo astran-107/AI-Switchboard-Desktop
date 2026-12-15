@@ -38,8 +38,8 @@
     "concurrently": "9.2.5",
     "electron": "45.5.0",
     "electron-builder": "26.18.0",
-    "svelte": "5.57.1",
-    "svelte-check": "4.2.1",
+    "svelte": "5.60.2",
+    "svelte-check": "4.8.0",
     "typescript": "5.9.3",
     "vite": "6.4.6",
     "wait-on": "8.0.4"
