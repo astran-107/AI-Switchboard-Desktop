@@ -12,7 +12,7 @@
     "ipaddr.js": "2.5.0",
     "parse5": "7.3.0",
     "sharp": "0.35.6",
-    "tldts-experimental": "7.6.4"
+    "tldts-experimental": "7.6.8"
   },
   "scripts": {
     "dev": "concurrently -k \"npm:dev:ui\" \"npm:dev:electron\"",
