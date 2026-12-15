@@ -1,0 +1,2437 @@
+{
+  "version": 1,
+  "providers": [
+    {
+      "id": "chatgpt",
+      "name": "ChatGPT",
+      "website": "https://chatgpt.com/",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "avoid",
+      "loginRequired": true,
+      "bestFor": [
+        "writing",
+        "coding",
+        "research"
+      ]
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "website": "https://gemini.google.com/",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "avoid",
+      "loginRequired": true,
+      "bestFor": [
+        "multimodal",
+        "writing",
+        "research"
+      ]
+    },
+    {
+      "id": "grok",
+      "name": "Grok",
+      "website": "https://grok.com/",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "avoid",
+      "loginRequired": true,
+      "bestFor": [
+        "coding",
+        "research",
+        "brainstorming"
+      ]
+    },
+    {
+      "id": "claude",
+      "name": "Claude",
+      "website": "https://claude.ai/chat",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "avoid",
+      "loginRequired": true,
+      "bestFor": [
+        "writing",
+        "coding",
+        "analysis"
+      ]
+    },
+    {
+      "id": "deepseek",
+      "name": "Deepseek",
+      "website": "https://chat.deepseek.com/",
+      "category": "chatbot",
+      "iconUrl": "https://cdn.deepseek.com/chat/icon.png",
+      "pricing": "free",
+      "privacy": "avoid",
+      "loginRequired": true,
+      "bestFor": [
+        "coding",
+        "reasoning",
+        "technical"
+      ]
+    },
+    {
+      "id": "perplexity",
+      "name": "Perplexity",
+      "website": "https://www.perplexity.ai/",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "avoid",
+      "loginRequired": true,
+      "bestFor": [
+        "research",
+        "fact-checking",
+        "summarization"
+      ]
+    },
+    {
+      "id": "qwen",
+      "name": "Qwen",
+      "website": "https://chat.qwen.ai/",
+      "iconUrl": "https://qwen.ai/favicon.ico",
+      "category": "chatbot",
+      "desktopOnly": true
+    },
+    {
+      "id": "cycleai",
+      "name": "CycleAI",
+      "website": "https://www.cycleai.ai/",
+      "category": "character chat",
+      "description": "Story-first character roleplay, fantasy, drama and interactive stories.",
+      "iconUrl": "https://www.cycleai.ai/favicon.ico",
+      "desktopOnly": true
+    },
+    {
+      "id": "janitor-ai",
+      "name": "Janitor AI",
+      "website": "https://janitorai.com/",
+      "category": "chatbot",
+      "description": "Community-created character chats and flexible roleplay.",
+      "iconUrl": "https://janitorai.com/favicon.ico",
+      "pricing": "freemium",
+      "privacy": "avoid",
+      "loginRequired": false,
+      "bestFor": [
+        "roleplay",
+        "nsfw",
+        "storytelling"
+      ]
+    },
+    {
+      "id": "character-ai",
+      "name": "Character AI",
+      "website": "https://character.ai/",
+      "category": "chatbot",
+      "description": "Large community character library and conversational roleplay.",
+      "iconUrl": "https://beta.character.ai/favicon.ico",
+      "pricing": "freemium",
+      "privacy": "avoid",
+      "loginRequired": true,
+      "bestFor": [
+        "roleplay",
+        "storytelling",
+        "entertainment"
+      ]
+    },
+    {
+      "id": "ai-dungeon",
+      "name": "AI Dungeon",
+      "website": "https://aidungeon.com/",
+      "category": "character chat",
+      "description": "Interactive adventures, branching stories and scenario-driven play.",
+      "iconUrl": "https://aidungeon.com/favicon.ico",
+      "desktopOnly": true
+    },
+    {
+      "id": "dreamgen",
+      "name": "DreamGen",
+      "website": "https://dreamgen.com/role-playing",
+      "category": "character chat",
+      "description": "Scenario-based roleplay and multi-character interactive fiction.",
+      "iconUrl": "https://dreamgen.com/favicon.ico",
+      "desktopOnly": true
+    },
+    {
+      "id": "joyland-ai",
+      "name": "Joyland AI",
+      "website": "https://www.joyland.ai/",
+      "category": "character chat",
+      "description": "Character chats, roleplay and interactive stories.",
+      "iconUrl": "https://www.joyland.ai/favicon.ico",
+      "desktopOnly": true
+    },
+    {
+      "id": "sakura-ai",
+      "name": "Sakura AI",
+      "website": "https://www.sakura.fm/",
+      "category": "character chat",
+      "description": "Community AI characters and roleplay.",
+      "iconUrl": "https://www.sakura.fm/favicon.ico",
+      "desktopOnly": true
+    },
+    {
+      "id": "spicychat",
+      "name": "Spicychat",
+      "website": "https://spicychat.ai/",
+      "category": "chatbot",
+      "description": "Character discovery and roleplay chats.",
+      "iconUrl": "https://spicychat.ai/favicon.ico",
+      "pricing": "freemium",
+      "privacy": "avoid",
+      "loginRequired": false,
+      "bestFor": [
+        "roleplay",
+        "nsfw",
+        "entertainment"
+      ]
+    },
+    {
+      "id": "crushon-ai",
+      "name": "CrushOn.AI",
+      "website": "https://chat.crushon.ai/",
+      "category": "character chat",
+      "description": "Character chat, custom personas and longer roleplay.",
+      "iconUrl": "https://chat.crushon.ai/favicon.ico",
+      "desktopOnly": true
+    },
+    {
+      "id": "chub-ai",
+      "name": "Chub AI",
+      "website": "https://chub.ai/",
+      "category": "chatbot",
+      "description": "Character cards, lorebooks and roleplay community.",
+      "iconUrl": "https://chub.ai/favicon.ico",
+      "pricing": "freemium",
+      "privacy": "friendly",
+      "loginRequired": false,
+      "bestFor": [
+        "roleplaying",
+        "character chat",
+        "storytelling"
+      ]
+    },
+    {
+      "id": "polybuzz",
+      "name": "PolyBuzz",
+      "website": "https://www.polybuzz.ai/",
+      "category": "character chat",
+      "description": "AI character discovery and conversational roleplay.",
+      "iconUrl": "https://web-cdn.polyspeak.ai/polyweb-static/icons/logo_192.png",
+      "desktopOnly": true
+    },
+    {
+      "id": "talkie",
+      "name": "Talkie",
+      "website": "https://www.talkie-ai.com/",
+      "category": "character chat",
+      "description": "Community personas, character chat and voice-oriented experiences.",
+      "iconUrl": "https://www.talkie-ai.com/favicon.ico",
+      "desktopOnly": true
+    },
+    {
+      "id": "chai",
+      "name": "CHAI",
+      "website": "https://chai.ai/",
+      "category": "character chat",
+      "description": "AI character conversations and user-created personas.",
+      "iconUrl": "https://app.chai-ai.com/favicon.png",
+      "desktopOnly": true
+    },
+    {
+      "id": "emochi",
+      "name": "Emochi",
+      "website": "https://emochi.com/",
+      "category": "character chat",
+      "description": "AI character chat and interactive story experiences.",
+      "iconUrl": "https://emochi.com/favicon.ico",
+      "desktopOnly": true
+    },
+    {
+      "id": "perchance",
+      "name": "Perchance",
+      "website": "https://perchance.org/ai-chat",
+      "category": "chatbot",
+      "description": "Community generators, including character and roleplay tools.",
+      "iconUrl": "https://perchance.org/favicon.ico",
+      "pricing": "free",
+      "privacy": "neutral",
+      "loginRequired": false,
+      "bestFor": [
+        "story generation",
+        "roleplay",
+        "text adventures"
+      ]
+    },
+    {
+      "id": "novelai",
+      "name": "NovelAI",
+      "website": "https://novelai.net/",
+      "category": "character chat",
+      "description": "Long-form AI storytelling, writing tools and lorebooks.",
+      "iconUrl": "https://novelai.net/favicon.ico",
+      "desktopOnly": true
+    },
+    {
+      "id": "kindroid",
+      "name": "Kindroid",
+      "website": "https://kindroid.ai/",
+      "category": "character chat",
+      "description": "Custom AI companions, backstories and persistent memory.",
+      "iconUrl": "https://kindroid.ai/favicon.ico",
+      "desktopOnly": true
+    },
+    {
+      "id": "nomi",
+      "name": "Nomi",
+      "website": "https://nomi.ai/",
+      "category": "character chat",
+      "description": "Companion-style conversations with memory and group chat.",
+      "iconUrl": "https://nomi.ai/favicon.ico",
+      "desktopOnly": true
+    },
+    {
+      "id": "replika",
+      "name": "Replika",
+      "website": "https://replika.com/",
+      "category": "character chat",
+      "description": "Personal AI companion and relationship-style chat.",
+      "iconUrl": "https://replika.com/favicon.ico",
+      "desktopOnly": true
+    },
+    {
+      "id": "candy-ai",
+      "name": "Candy AI",
+      "website": "https://candy.ai/",
+      "category": "character chat",
+      "description": "AI companion chat with generated media and voice features.",
+      "iconUrl": "https://candy.ai/favicon.ico",
+      "desktopOnly": true
+    },
+    {
+      "id": "ourdream-ai",
+      "name": "OurDream AI",
+      "website": "https://ourdream.ai/",
+      "category": "character chat",
+      "description": "AI character and companion roleplay.",
+      "iconUrl": "https://ourdream.ai/favicon.ico",
+      "desktopOnly": true
+    },
+    {
+      "id": "web-d3c6a2c04f6edea5cb1c",
+      "name": "Duck AI",
+      "website": "https://duck.ai/",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "friendly",
+      "loginRequired": false,
+      "bestFor": [
+        "private chat",
+        "image gen",
+        "pdf chat"
+      ]
+    },
+    {
+      "id": "web-0bb023df865ea4036c5a",
+      "name": "Venice",
+      "website": "https://venice.ai/chat",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "friendly",
+      "loginRequired": false,
+      "bestFor": [
+        "uncensored chat",
+        "creative writing",
+        "privacy"
+      ]
+    },
+    {
+      "id": "web-b40ca58809a6c60b1ce2",
+      "name": "Lumo",
+      "website": "https://lumo.proton.me/",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "friendly",
+      "loginRequired": true,
+      "bestFor": [
+        "private chat",
+        "secure AI",
+        "assistance"
+      ]
+    },
+    {
+      "id": "web-152a3ae5323b4c0982d6",
+      "name": "Google Ai Studio",
+      "website": "https://aistudio.google.com/",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "avoid",
+      "loginRequired": true,
+      "bestFor": [
+        "prompt engineering",
+        "app building",
+        "experimentation"
+      ]
+    },
+    {
+      "id": "web-ae6d55c7ec7ba1af79cd",
+      "name": "Mistral",
+      "website": "https://chat.mistral.ai/",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "friendly",
+      "loginRequired": true,
+      "bestFor": [
+        "coding",
+        "research",
+        "writing"
+      ]
+    },
+    {
+      "id": "web-ba601f7719566cf6c9d5",
+      "name": "Blackbox",
+      "website": "https://app.blackbox.ai/",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "friendly",
+      "loginRequired": false,
+      "bestFor": [
+        "coding",
+        "debugging",
+        "development"
+      ]
+    },
+    {
+      "id": "web-f4b1fbd7dce4b7ce5d4d",
+      "name": "Copilot",
+      "website": "https://copilot.microsoft.com/",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "neutral",
+      "loginRequired": true,
+      "bestFor": [
+        "productivity",
+        "research",
+        "creative"
+      ]
+    },
+    {
+      "id": "web-f2f92250ab57dd9a00d9",
+      "name": "Brave",
+      "website": "https://search.brave.com/ask",
+      "category": "chatbot",
+      "pricing": "free",
+      "privacy": "friendly",
+      "loginRequired": false,
+      "bestFor": [
+        "private search",
+        "research",
+        "chat"
+      ]
+    },
+    {
+      "id": "web-ff80f15615b60f5d1fa2",
+      "name": "HuggingChat",
+      "website": "https://huggingface.co/",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "neutral",
+      "loginRequired": true,
+      "bestFor": [
+        "open models",
+        "experimentation",
+        "research"
+      ]
+    },
+    {
+      "id": "web-a84207e858e8c8d30bbd",
+      "name": "Meta AI",
+      "website": "https://www.meta.ai/",
+      "category": "chatbot",
+      "pricing": "free",
+      "privacy": "avoid",
+      "loginRequired": true,
+      "bestFor": [
+        "chat",
+        "image gen",
+        "creative"
+      ]
+    },
+    {
+      "id": "web-27d6ad931ce7868dd0f1",
+      "name": "Euria",
+      "website": "https://euria.infomaniak.com/",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "friendly",
+      "loginRequired": false,
+      "bestFor": [
+        "private chat",
+        "secure AI",
+        "assistance"
+      ]
+    },
+    {
+      "id": "web-99369d7e3a77a6104896",
+      "name": "Z AI",
+      "website": "https://chat.z.ai/",
+      "category": "chatbot",
+      "pricing": "free",
+      "privacy": "avoid",
+      "loginRequired": false,
+      "bestFor": [
+        "chat",
+        "research",
+        "writing"
+      ]
+    },
+    {
+      "id": "web-9c1070116ae5fd5d1210",
+      "name": "H2O GPTe",
+      "website": "https://h2ogpte.genai.h2o.ai/",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "neutral",
+      "loginRequired": false,
+      "bestFor": [
+        "data analysis",
+        "document processing",
+        "business"
+      ]
+    },
+    {
+      "id": "web-33f04a49393a4e947ff2",
+      "name": "Dola",
+      "website": "https://www.dola.com/chat",
+      "category": "chatbot",
+      "pricing": "free",
+      "privacy": "avoid",
+      "loginRequired": false,
+      "bestFor": [
+        "productivity",
+        "research",
+        "daily assistance"
+      ]
+    },
+    {
+      "id": "web-7a7ae1856c3e51ea7d8c",
+      "name": "Consensus",
+      "website": "https://consensus.app/",
+      "category": "chatbot",
+      "pricing": "free",
+      "privacy": "avoid",
+      "loginRequired": false,
+      "bestFor": [
+        "academic search",
+        "evidence synthesis",
+        "research"
+      ]
+    },
+    {
+      "id": "web-4f112921113e3120180c",
+      "name": "PLLuM",
+      "website": "https://pllum.clarin-pl.eu/",
+      "category": "chatbot",
+      "pricing": "free",
+      "privacy": "avoid",
+      "loginRequired": false,
+      "bestFor": [
+        "Polish language",
+        "chat",
+        "research"
+      ]
+    },
+    {
+      "id": "web-5e6e1bbc507dde26f551",
+      "name": "GPai",
+      "website": "https://gpai.app/",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "avoid",
+      "loginRequired": false,
+      "bestFor": [
+        "chat",
+        "writing",
+        "research"
+      ]
+    },
+    {
+      "id": "web-b0617da11b63c39b8fa7",
+      "name": "Public AI",
+      "website": "https://publicai.co/chat",
+      "category": "chatbot",
+      "pricing": "free",
+      "privacy": "neutral",
+      "loginRequired": false,
+      "bestFor": [
+        "open access",
+        "research",
+        "chat"
+      ]
+    },
+    {
+      "id": "web-a64330dfad3867d4fd1c",
+      "name": "Arena",
+      "website": "https://arena.ai/",
+      "category": "chatbot",
+      "pricing": "free",
+      "privacy": "avoid",
+      "loginRequired": false,
+      "bestFor": [
+        "model comparison",
+        "benchmarking",
+        "chat"
+      ]
+    },
+    {
+      "id": "web-ad00b76bbea4e5f265f7",
+      "name": "OpenRouter Chat",
+      "website": "https://openrouter.ai/chat",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "friendly",
+      "loginRequired": true,
+      "bestFor": [
+        "multi-model",
+        "routing",
+        "developer"
+      ]
+    },
+    {
+      "id": "web-05f1f3ea89e7c8948094",
+      "name": "MiroMind AI",
+      "website": "https://dr.miromind.ai/",
+      "category": "chatbot",
+      "pricing": "free",
+      "privacy": "neutral",
+      "loginRequired": false,
+      "bestFor": [
+        "chat",
+        "writing",
+        "productivity"
+      ]
+    },
+    {
+      "id": "web-78edf337a580d9feaad8",
+      "name": "YouAI",
+      "website": "https://you.com/?tbm=youchat&fromSearchBar=true&chatMode=default",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "neutral",
+      "loginRequired": true,
+      "bestFor": [
+        "search",
+        "research",
+        "personalized"
+      ]
+    },
+    {
+      "id": "web-af8b155d22a1b5eb1487",
+      "name": "Together AI",
+      "website": "https://chat.together.ai/",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "avoid",
+      "loginRequired": false,
+      "bestFor": [
+        "open models",
+        "experimentation",
+        "research"
+      ]
+    },
+    {
+      "id": "web-1f8d58b1986e0434bb0b",
+      "name": "SecAI",
+      "website": "https://i.secai.ai/chat",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "avoid",
+      "loginRequired": false,
+      "bestFor": [
+        "cybersecurity",
+        "technical",
+        "chat"
+      ]
+    },
+    {
+      "id": "web-00c3e33ff3a87fbace15",
+      "name": "Mammouth AI",
+      "website": "https://mammouth.ai/",
+      "category": "chatbot",
+      "pricing": "paid",
+      "privacy": "friendly",
+      "loginRequired": true,
+      "bestFor": [
+        "multi-model",
+        "image gen",
+        "video gen"
+      ]
+    },
+    {
+      "id": "web-2b609fd4339c46a71a6a",
+      "name": "TurboSeek",
+      "website": "https://www.turboseek.io/",
+      "category": "chatbot",
+      "pricing": "free",
+      "privacy": "friendly",
+      "loginRequired": false,
+      "bestFor": [
+        "fast answers",
+        "research",
+        "search"
+      ]
+    },
+    {
+      "id": "web-6efa7af227edf5d9b195",
+      "name": "Kimi",
+      "website": "https://www.kimi.com/",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "avoid",
+      "loginRequired": true,
+      "bestFor": [
+        "coding",
+        "long context",
+        "chat"
+      ]
+    },
+    {
+      "id": "web-e47221910df04d1fff71",
+      "name": "Indus",
+      "website": "https://indus.sarvam.ai/",
+      "category": "chatbot",
+      "pricing": "free",
+      "privacy": "neutral",
+      "loginRequired": true,
+      "bestFor": [
+        "Indian languages",
+        "regional AI",
+        "research"
+      ]
+    },
+    {
+      "id": "web-487766e7bfa17fb2bac0",
+      "name": "Poe",
+      "website": "https://poe.com/",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "avoid",
+      "loginRequired": true,
+      "bestFor": [
+        "multi-model",
+        "chat",
+        "creative"
+      ]
+    },
+    {
+      "id": "web-0e52271e0e30b76558b4",
+      "name": "Paperguide AI",
+      "website": "https://paperguide.ai/",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "avoid",
+      "loginRequired": false,
+      "bestFor": [
+        "academic research",
+        "literature review",
+        "citation"
+      ]
+    },
+    {
+      "id": "web-b1515143773aca2cf766",
+      "name": "Elicit",
+      "website": "https://elicit.com/",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "neutral",
+      "loginRequired": true,
+      "bestFor": [
+        "scientific research",
+        "systematic reviews",
+        "evidence"
+      ]
+    },
+    {
+      "id": "web-aea8c49448d743ab1578",
+      "name": "SciSpace AI",
+      "website": "https://scispace.com/",
+      "category": "chatbot",
+      "pricing": "free",
+      "privacy": "avoid",
+      "loginRequired": false,
+      "bestFor": [
+        "pdf chat",
+        "literature review",
+        "academic"
+      ]
+    },
+    {
+      "id": "web-2a8ef87e9cbe9495e39b",
+      "name": "Genspark AI",
+      "website": "https://www.genspark.ai/",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "avoid",
+      "loginRequired": false,
+      "bestFor": [
+        "ai search",
+        "summarization",
+        "research"
+      ]
+    },
+    {
+      "id": "web-da395267d659043c5878",
+      "name": "10b AI",
+      "website": "https://10b.ai/",
+      "category": "chatbot",
+      "pricing": "paid",
+      "privacy": "neutral",
+      "loginRequired": true,
+      "bestFor": [
+        "productivity",
+        "creative",
+        "enterprise"
+      ]
+    },
+    {
+      "id": "web-94cbc24e6bf9a9dda8b6",
+      "name": "Manus",
+      "website": "https://manus.im/",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "avoid",
+      "loginRequired": false,
+      "bestFor": [
+        "chat",
+        "writing",
+        "assistance"
+      ]
+    },
+    {
+      "id": "web-5108573b4290da4cc919",
+      "name": "Thaura",
+      "website": "https://thaura.ai/",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "friendly",
+      "loginRequired": false,
+      "bestFor": [
+        "private chat",
+        "secure AI",
+        "creative"
+      ]
+    },
+    {
+      "id": "web-618eb330ebc9400df325",
+      "name": "Doubao",
+      "website": "https://www.doubao.com/chat",
+      "category": "chatbot",
+      "pricing": "free",
+      "privacy": "avoid",
+      "loginRequired": true,
+      "bestFor": [
+        "Chinese",
+        "multimodal",
+        "daily use"
+      ]
+    },
+    {
+      "id": "web-c96040ab10730a540b0b",
+      "name": "Usul",
+      "website": "https://usul.ai/",
+      "category": "chatbot",
+      "pricing": "free",
+      "privacy": "neutral",
+      "loginRequired": false,
+      "bestFor": [
+        "chat",
+        "research",
+        "writing"
+      ]
+    },
+    {
+      "id": "web-3fa0aa666678038ed4de",
+      "name": "Ernie",
+      "website": "https://ernie.baidu.com/",
+      "category": "chatbot",
+      "pricing": "free",
+      "privacy": "avoid",
+      "loginRequired": true,
+      "bestFor": [
+        "Chinese",
+        "search",
+        "multimodal"
+      ]
+    },
+    {
+      "id": "web-1bc127efd8c7f27eb648",
+      "name": "Yupp AI",
+      "website": "https://yupp.ai/",
+      "category": "chatbot",
+      "pricing": "free",
+      "privacy": "avoid",
+      "loginRequired": false,
+      "bestFor": [
+        "chat",
+        "creative writing",
+        "entertainment"
+      ]
+    },
+    {
+      "id": "web-2750efefad82dc841687",
+      "name": "NilGPT",
+      "website": "https://nilgpt.xyz/app",
+      "category": "chatbot",
+      "pricing": "free",
+      "privacy": "friendly",
+      "loginRequired": false,
+      "bestFor": [
+        "private chat",
+        "uncensored",
+        "creative"
+      ]
+    },
+    {
+      "id": "web-1a1033330255a23ebb88",
+      "name": "Nadanada Chat",
+      "website": "https://nadanada.me/chat",
+      "category": "chatbot",
+      "pricing": "free",
+      "privacy": "friendly",
+      "loginRequired": false,
+      "bestFor": [
+        "roleplay",
+        "creative writing",
+        "entertainment"
+      ]
+    },
+    {
+      "id": "web-ac8565e3d0c16144bf12",
+      "name": "Llama Tutor",
+      "website": "https://llamatutor.together.ai/",
+      "category": "chatbot",
+      "pricing": "free",
+      "privacy": "neutral",
+      "loginRequired": false,
+      "bestFor": [
+        "education",
+        "tutoring",
+        "learning"
+      ]
+    },
+    {
+      "id": "web-55f829a260bc745590c0",
+      "name": "xPrivo",
+      "website": "https://www.xprivo.com/",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "friendly",
+      "loginRequired": false,
+      "bestFor": [
+        "private AI",
+        "secure chat",
+        "privacy"
+      ]
+    },
+    {
+      "id": "web-03cd88ea98b7f6c663ea",
+      "name": "Allen AI",
+      "website": "https://playground.allenai.org/",
+      "category": "chatbot",
+      "pricing": "free",
+      "privacy": "neutral",
+      "loginRequired": false,
+      "bestFor": [
+        "research",
+        "experimentation",
+        "science"
+      ]
+    },
+    {
+      "id": "web-3b438c917184329175e4",
+      "name": "SEA-LION",
+      "website": "https://playground.sea-lion.ai/",
+      "category": "chatbot",
+      "pricing": "free",
+      "privacy": "neutral",
+      "loginRequired": false,
+      "bestFor": [
+        "Southeast Asian",
+        "regional AI",
+        "research"
+      ]
+    },
+    {
+      "id": "web-955557f254985f805953",
+      "name": "MiMo Studio",
+      "website": "https://aistudio.xiaomimimo.com/#/c",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "avoid",
+      "loginRequired": false,
+      "bestFor": [
+        "multimodal",
+        "creative",
+        "Chinese"
+      ]
+    },
+    {
+      "id": "web-efae14a88a44310999e1",
+      "name": "Confer",
+      "website": "https://confer.to/",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "friendly",
+      "loginRequired": false,
+      "bestFor": [
+        "meetings",
+        "summarization",
+        "productivity"
+      ]
+    },
+    {
+      "id": "web-c823ea31cd2a2e9e8fb7",
+      "name": "Google",
+      "website": "https://google.com/ai",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "avoid",
+      "loginRequired": true,
+      "bestFor": [
+        "search integration",
+        "multimodal",
+        "productivity"
+      ]
+    },
+    {
+      "id": "web-1a8f3b4271e903aef107",
+      "name": "Mercury",
+      "website": "https://chat.inceptionlabs.ai/",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "neutral",
+      "loginRequired": false,
+      "bestFor": [
+        "chat",
+        "research",
+        "writing"
+      ]
+    },
+    {
+      "id": "web-30ddcd88a2749e3f694c",
+      "name": "Baidu Wenxin",
+      "website": "https://wenxin.baidu.com/",
+      "category": "chatbot",
+      "pricing": "free",
+      "privacy": "avoid",
+      "loginRequired": true,
+      "bestFor": [
+        "Chinese",
+        "search",
+        "creative"
+      ]
+    },
+    {
+      "id": "web-47ee6f5c37f2f6bc0ca9",
+      "name": "Baidu Yiyan",
+      "website": "https://yiyan.baidu.com/",
+      "category": "chatbot",
+      "pricing": "free",
+      "privacy": "avoid",
+      "loginRequired": true,
+      "bestFor": [
+        "Chinese",
+        "multimodal",
+        "assistance"
+      ]
+    },
+    {
+      "id": "web-37c688ff52e5e56891d0",
+      "name": "MiniMax",
+      "website": "https://agent.minimaxi.com/",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "avoid",
+      "loginRequired": true,
+      "bestFor": [
+        "agentic AI",
+        "chat",
+        "creative"
+      ]
+    },
+    {
+      "id": "web-c7950a8053fe8d7ccd89",
+      "name": "Zhipu Qingyan",
+      "website": "https://chatglm.cn/",
+      "category": "chatbot",
+      "pricing": "free",
+      "privacy": "avoid",
+      "loginRequired": true,
+      "bestFor": [
+        "Chinese",
+        "coding",
+        "writing"
+      ]
+    },
+    {
+      "id": "web-5ddc98fd8bc23bb50730",
+      "name": "Xunfei Starfire",
+      "website": "https://xinghuo.xfyun.cn/chat",
+      "category": "chatbot",
+      "pricing": "free",
+      "privacy": "avoid",
+      "loginRequired": true,
+      "bestFor": [
+        "voice AI",
+        "Chinese",
+        "productivity"
+      ]
+    },
+    {
+      "id": "web-025d72ec58894405f1e0",
+      "name": "Tencent Yuanbao",
+      "website": "https://yuanbao.tencent.com/",
+      "category": "chatbot",
+      "pricing": "free",
+      "privacy": "avoid",
+      "loginRequired": true,
+      "bestFor": [
+        "Chinese",
+        "multimodal",
+        "entertainment"
+      ]
+    },
+    {
+      "id": "web-60e74b04e8e7817ab671",
+      "name": "LongCat",
+      "website": "https://longcat.chat/",
+      "category": "chatbot",
+      "pricing": "free",
+      "privacy": "avoid",
+      "loginRequired": false,
+      "bestFor": [
+        "long context",
+        "document analysis",
+        "research"
+      ]
+    },
+    {
+      "id": "web-8aa4b5564189fc158625",
+      "name": "Mike",
+      "website": "https://app.mikeoss.com/assistant",
+      "category": "chatbot",
+      "pricing": "paid",
+      "privacy": "neutral",
+      "loginRequired": true,
+      "bestFor": [
+        "productivity",
+        "task management",
+        "personal assistant"
+      ]
+    },
+    {
+      "id": "web-c6c2b4dc8bad3f9daaa8",
+      "name": "Sci Bot",
+      "website": "https://sci-bot.ru/",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "avoid",
+      "loginRequired": false,
+      "bestFor": [
+        "scientific research",
+        "academic assistance",
+        "science"
+      ]
+    },
+    {
+      "id": "web-a6961ae4392b12a3d3a9",
+      "name": "Kai",
+      "website": "https://kai9000.com/app",
+      "category": "chatbot",
+      "pricing": "free",
+      "privacy": "friendly",
+      "loginRequired": false,
+      "bestFor": [
+        "chat",
+        "creative writing",
+        "roleplay"
+      ]
+    },
+    {
+      "id": "web-9180e751941f592f99e7",
+      "name": "Okara",
+      "website": "https://okara.ai/chat",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "friendly",
+      "loginRequired": false,
+      "bestFor": [
+        "private chat",
+        "uncensored",
+        "creative"
+      ]
+    },
+    {
+      "id": "web-b5897fdf38b121e7d526",
+      "name": "Obscurify AI",
+      "website": "https://obscurify.ai/",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "friendly",
+      "loginRequired": false,
+      "bestFor": [
+        "privacy-focused",
+        "secure AI",
+        "research"
+      ]
+    },
+    {
+      "id": "web-2cecda756eee6e322bed",
+      "name": "Nano GPT",
+      "website": "https://nano-gpt.com/conversation",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "neutral",
+      "loginRequired": false,
+      "bestFor": [
+        "fast responses",
+        "lightweight",
+        "daily use"
+      ]
+    },
+    {
+      "id": "web-c5154a09c54e5be4165b",
+      "name": "Kagi",
+      "website": "https://kagi.com/assistant",
+      "category": "chatbot",
+      "pricing": "paid",
+      "privacy": "friendly",
+      "loginRequired": true,
+      "bestFor": [
+        "search",
+        "privacy",
+        "research"
+      ]
+    },
+    {
+      "id": "web-5c22a3e621111bba2772",
+      "name": "Maple AI",
+      "website": "https://trymaple.ai/",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "friendly",
+      "loginRequired": false,
+      "bestFor": [
+        "chat",
+        "productivity",
+        "writing"
+      ]
+    },
+    {
+      "id": "web-0f3a57e8fadfb65b28ea",
+      "name": "Hacker AI",
+      "website": "https://hackerai.co/",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "avoid",
+      "loginRequired": false,
+      "bestFor": [
+        "coding",
+        "hacking tools",
+        "security"
+      ]
+    },
+    {
+      "id": "web-5905660cbe8c672f9f41",
+      "name": "Ellydee",
+      "website": "https://ellydee.ai/",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "friendly",
+      "loginRequired": false,
+      "bestFor": [
+        "chat",
+        "creative",
+        "productivity"
+      ]
+    },
+    {
+      "id": "web-b1b70d7151d2a4130ee4",
+      "name": "RuFlo",
+      "website": "https://flo.ruv.io/",
+      "category": "chatbot",
+      "pricing": "free",
+      "privacy": "neutral",
+      "loginRequired": false,
+      "bestFor": [
+        "Russian",
+        "chat",
+        "research"
+      ]
+    },
+    {
+      "id": "web-0fc830371440814dcc74",
+      "name": "Reddit",
+      "website": "https://www.reddit.com/answers",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "avoid",
+      "loginRequired": true,
+      "bestFor": [
+        "community answers",
+        "research",
+        "trends"
+      ]
+    },
+    {
+      "id": "web-644726fcf291a2da8855",
+      "name": "Copilot 365",
+      "website": "https://m365.cloud.microsoft/chat",
+      "category": "chatbot",
+      "pricing": "paid",
+      "privacy": "avoid",
+      "loginRequired": true,
+      "bestFor": [
+        "microsoft 365",
+        "productivity",
+        "business"
+      ]
+    },
+    {
+      "id": "web-be34aae1ad81f32a7b57",
+      "name": "Chat Jimmy",
+      "website": "https://chatjimmy.ai/",
+      "category": "chatbot",
+      "pricing": "free",
+      "privacy": "neutral",
+      "loginRequired": false,
+      "bestFor": [
+        "chat",
+        "entertainment",
+        "daily"
+      ]
+    },
+    {
+      "id": "web-94f356053d818fc4724c",
+      "name": "StepFun",
+      "website": "https://www.stepfun.com/",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "avoid",
+      "loginRequired": false,
+      "bestFor": [
+        "multimodal",
+        "creative",
+        "Chinese"
+      ]
+    },
+    {
+      "id": "web-bf4c4cb3e537c41e086e",
+      "name": "Uncensored AI",
+      "website": "https://uncensored.com/ai",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "avoid",
+      "loginRequired": false,
+      "bestFor": [
+        "uncensored chat",
+        "roleplay",
+        "writing"
+      ]
+    },
+    {
+      "id": "web-3903851b3eb877ba221d",
+      "name": "Minara",
+      "website": "https://minara.ai/app/chat",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "avoid",
+      "loginRequired": false,
+      "bestFor": [
+        "chat",
+        "research",
+        "writing"
+      ]
+    },
+    {
+      "id": "web-050e27fb761851be71a3",
+      "name": "Morphic",
+      "website": "https://chat.morphic.sh/",
+      "category": "chatbot",
+      "pricing": "free",
+      "privacy": "friendly",
+      "loginRequired": false,
+      "bestFor": [
+        "private chat",
+        "research",
+        "creative"
+      ]
+    },
+    {
+      "id": "web-9f2903ae8c2992837d37",
+      "name": "PayPerQ",
+      "website": "https://ppq.ai/",
+      "category": "chatbot",
+      "pricing": "paid",
+      "privacy": "neutral",
+      "loginRequired": true,
+      "bestFor": [
+        "pay-per-query",
+        "research",
+        "on-demand"
+      ]
+    },
+    {
+      "id": "web-fa92454c9d7b3cf26a01",
+      "name": "Alice AI",
+      "website": "https://alice.yandex.ru/",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "avoid",
+      "loginRequired": true,
+      "bestFor": [
+        "Russian",
+        "voice",
+        "yandex"
+      ]
+    },
+    {
+      "id": "web-1e857fbe61410c78c2a3",
+      "name": "GigaChat",
+      "website": "https://giga.chat/",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "avoid",
+      "loginRequired": true,
+      "bestFor": [
+        "Russian",
+        "multimodal",
+        "creative"
+      ]
+    },
+    {
+      "id": "web-5d08d09ed62529633d13",
+      "name": "Deep AI",
+      "website": "https://deepai.org/chat",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "avoid",
+      "loginRequired": false,
+      "bestFor": [
+        "image gen",
+        "chat",
+        "creative"
+      ]
+    },
+    {
+      "id": "web-f0f58cee10bd2d7b0a1b",
+      "name": "Free Stock AI",
+      "website": "https://free.stockai.trade/",
+      "category": "chatbot",
+      "pricing": "free",
+      "privacy": "neutral",
+      "loginRequired": false,
+      "bestFor": [
+        "stock analysis",
+        "financial research",
+        "market"
+      ]
+    },
+    {
+      "id": "web-f567c7bcdc62abd1755e",
+      "name": "DeepCogito",
+      "website": "https://chat.deepcogito.com/",
+      "category": "chatbot",
+      "pricing": "free",
+      "privacy": "neutral",
+      "loginRequired": false,
+      "bestFor": [
+        "reasoning",
+        "research",
+        "technical"
+      ]
+    },
+    {
+      "id": "web-3c3ee09f525438765829",
+      "name": "Base44",
+      "website": "https://app.base44.com/",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "avoid",
+      "loginRequired": true,
+      "bestFor": [
+        "no-code",
+        "app building",
+        "productivity"
+      ]
+    },
+    {
+      "id": "web-152b3f4b8b7592180ee5",
+      "name": "Deep Hat",
+      "website": "https://app.deephat.ai/",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "friendly",
+      "loginRequired": true,
+      "bestFor": [
+        "cybersecurity",
+        "red teaming",
+        "devsecops"
+      ]
+    },
+    {
+      "id": "web-e94ef17907a481d1e12a",
+      "name": "Matrix Chats",
+      "website": "https://matrixchats.com/",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "neutral",
+      "loginRequired": true,
+      "bestFor": [
+        "uncensored chat",
+        "image gen",
+        "writing"
+      ]
+    },
+    {
+      "id": "web-b64cdc49d5ccbb9d4ec5",
+      "name": "Aura Chat",
+      "website": "https://chataura.com.br/",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "neutral",
+      "loginRequired": true,
+      "bestFor": [
+        "uncensored chat",
+        "roleplay",
+        "writing"
+      ]
+    },
+    {
+      "id": "web-0a586f02eb2de8378fc4",
+      "name": "Evaristo.ai",
+      "website": "https://evaristo.ai/",
+      "category": "chatbot",
+      "pricing": "free",
+      "privacy": "friendly",
+      "loginRequired": false,
+      "bestFor": [
+        "Portuguese",
+        "creative writing",
+        "research"
+      ]
+    },
+    {
+      "id": "web-a1f8aeb6813a98173b95",
+      "name": "Ecosia AI Chat",
+      "website": "https://www.ecosia.org/ai-chat",
+      "category": "chatbot",
+      "pricing": "free",
+      "privacy": "friendly",
+      "loginRequired": false,
+      "bestFor": [
+        "sustainable",
+        "research",
+        "advice"
+      ]
+    },
+    {
+      "id": "web-7937dbdf77c6ad8e0c50",
+      "name": "HackAIGC",
+      "website": "https://chat.hackaigc.com/",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "neutral",
+      "loginRequired": true,
+      "bestFor": [
+        "nsfw",
+        "creative writing",
+        "image gen"
+      ]
+    },
+    {
+      "id": "web-127e574af9509e371a0c",
+      "name": "Arcee AI Chat",
+      "website": "https://chat.arcee.ai/",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "neutral",
+      "loginRequired": true,
+      "bestFor": [
+        "reasoning",
+        "coding",
+        "writing"
+      ]
+    },
+    {
+      "id": "web-af5cb4928032509aef8d",
+      "name": "WormGPT",
+      "website": "https://www.wormgpt.ai/chat",
+      "category": "chatbot",
+      "pricing": "paid",
+      "privacy": "friendly",
+      "loginRequired": true,
+      "bestFor": [
+        "uncensored chat",
+        "hacking research",
+        "coding"
+      ]
+    },
+    {
+      "id": "web-c1b405b2155c7bbe4e37",
+      "name": "Meli AI",
+      "website": "https://app.meli.im/",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "neutral",
+      "loginRequired": true,
+      "bestFor": [
+        "personal assistance",
+        "task management",
+        "reminders"
+      ]
+    },
+    {
+      "id": "web-4e0020b3c759e8f0b8e2",
+      "name": "Bielik AI",
+      "website": "https://chat.bielik.ai/?lang=en",
+      "category": "chatbot",
+      "pricing": "free",
+      "privacy": "neutral",
+      "loginRequired": true,
+      "bestFor": [
+        "conversation",
+        "research",
+        "summarization"
+      ]
+    },
+    {
+      "id": "web-519b3075f6fc24e15d9c",
+      "name": "Internxt AI",
+      "website": "https://ai.internxt.com/",
+      "category": "chatbot",
+      "pricing": "free",
+      "privacy": "friendly",
+      "loginRequired": false,
+      "bestFor": [
+        "research",
+        "coding",
+        "general questions"
+      ]
+    },
+    {
+      "id": "web-487d5dfaa4c35f3a10b5",
+      "name": "Woozlit",
+      "website": "https://woozlit.com/",
+      "category": "chatbot",
+      "pricing": "free",
+      "privacy": "neutral",
+      "loginRequired": true,
+      "bestFor": [
+        "general questions",
+        "productivity",
+        "image generation"
+      ]
+    },
+    {
+      "id": "web-9ff8b0f290a9ec9011d9",
+      "name": "AiAiAi",
+      "website": "https://app.aiaiai.chat/",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "neutral",
+      "loginRequired": true,
+      "bestFor": [
+        "general questions",
+        "model comparison",
+        "productivity"
+      ]
+    },
+    {
+      "id": "web-4d5dcb892a23d0414d4e",
+      "name": "Shannon AI",
+      "website": "https://shannon-ai.com/chat",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "neutral",
+      "loginRequired": true,
+      "bestFor": [
+        "red teaming",
+        "research",
+        "uncensored chat"
+      ]
+    },
+    {
+      "id": "web-14e9c8a154f02a2ff922",
+      "name": "Raccoon AI",
+      "website": "https://raccoonai.tech/",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "neutral",
+      "loginRequired": true,
+      "bestFor": [
+        "web apps",
+        "presentations",
+        "data analysis"
+      ]
+    },
+    {
+      "id": "web-2a2a06e147a28452c2ea",
+      "name": "Qwen Studio",
+      "website": "https://qwen.ai/",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "neutral",
+      "loginRequired": false,
+      "bestFor": [
+        "chatbot",
+        "research",
+        "image generation"
+      ]
+    },
+    {
+      "id": "web-93c6684cf02ec9620db6",
+      "name": "Magisterium AI",
+      "website": "https://www.magisterium.com/",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "neutral",
+      "loginRequired": true,
+      "bestFor": [
+        "catholic research",
+        "theological questions",
+        "faith education"
+      ]
+    },
+    {
+      "id": "web-a5fd648fd6c01f62c95b",
+      "name": "Deepshi",
+      "website": "https://deepshi.ai/chat",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "friendly",
+      "loginRequired": false,
+      "bestFor": [
+        "conversation",
+        "creative thinking",
+        "image generation"
+      ]
+    },
+    {
+      "id": "web-5514513ba2311b921062",
+      "name": "Atlas Cloud",
+      "website": "https://www.atlascloud.ai/",
+      "category": "chatbot",
+      "pricing": "paid",
+      "privacy": "neutral",
+      "loginRequired": true,
+      "bestFor": [
+        "multimodal generation",
+        "video creation",
+        "image editing"
+      ]
+    },
+    {
+      "id": "web-e3c4f314eea5329d785a",
+      "name": "Unlimited AI",
+      "website": "https://unlimitedai.org/chat",
+      "category": "chatbot",
+      "pricing": "free",
+      "privacy": "neutral",
+      "loginRequired": false,
+      "bestFor": [
+        "general chat",
+        "writing",
+        "coding"
+      ]
+    },
+    {
+      "id": "web-f1ecca5bd96d6df44ccd",
+      "name": "Saucepan AI",
+      "website": "https://saucepan.ai/",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "friendly",
+      "loginRequired": true,
+      "bestFor": [
+        "conversation",
+        "roleplay",
+        "creative writing"
+      ]
+    },
+    {
+      "id": "web-f87819e5c31c485104a2",
+      "name": "EcoGPT",
+      "website": "https://ecogpt.com/",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "neutral",
+      "loginRequired": false,
+      "bestFor": [
+        "conversation",
+        "writing",
+        "research",
+        "image generation"
+      ]
+    },
+    {
+      "id": "web-59da9847ae3f859936ee",
+      "name": "Tinfoil Private Chat",
+      "website": "https://chat.tinfoil.sh/",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "friendly",
+      "loginRequired": false,
+      "bestFor": [
+        "conversation",
+        "research",
+        "writing"
+      ]
+    },
+    {
+      "id": "web-c5d726cc071346dacb89",
+      "name": "Agnai Chat",
+      "website": "https://agnai.chat/",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "friendly",
+      "loginRequired": false,
+      "bestFor": [
+        "roleplaying",
+        "character chat",
+        "storytelling"
+      ]
+    },
+    {
+      "id": "web-1dc2fd07693cc5207baa",
+      "name": "ChatMinerva",
+      "website": "https://chatminerva.org/",
+      "category": "chatbot",
+      "pricing": "free",
+      "privacy": "neutral",
+      "loginRequired": true,
+      "bestFor": [
+        "research",
+        "document analysis",
+        "summarization"
+      ]
+    },
+    {
+      "id": "web-926052a1cbcdc956514f",
+      "name": "MiniMax Code",
+      "website": "https://code.minimax.io/",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "neutral",
+      "loginRequired": true,
+      "bestFor": [
+        "coding",
+        "debugging",
+        "research"
+      ]
+    },
+    {
+      "id": "web-e6dcc3dda9a7d4426957",
+      "name": "DeepSeek (Deutsch)",
+      "website": "https://deepseek.de/",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "neutral",
+      "loginRequired": false,
+      "bestFor": [
+        "research",
+        "writing",
+        "coding"
+      ]
+    },
+    {
+      "id": "web-6459581aa1a6d1d44f90",
+      "name": "Zapia",
+      "website": "https://app.zapia.com/",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "neutral",
+      "loginRequired": true,
+      "bestFor": [
+        "scheduling",
+        "messaging",
+        "shopping"
+      ]
+    },
+    {
+      "id": "web-54811ccabdc79acbf987",
+      "name": "Cursor Agents",
+      "website": "https://cursor.com/agents",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "friendly",
+      "loginRequired": true,
+      "bestFor": [
+        "coding",
+        "debugging",
+        "research"
+      ]
+    },
+    {
+      "id": "web-7a58ba0f9827a8dcfa98",
+      "name": "Replit",
+      "website": "https://www.replit.com/",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "neutral",
+      "loginRequired": true,
+      "bestFor": [
+        "coding",
+        "debugging",
+        "prototyping"
+      ]
+    },
+    {
+      "id": "web-731d0e59b29e941577dc",
+      "name": "DeepSeek AI",
+      "website": "https://deep-seek.ai/",
+      "category": "chatbot",
+      "pricing": "free",
+      "privacy": "friendly",
+      "loginRequired": false,
+      "bestFor": [
+        "chat",
+        "coding",
+        "writing"
+      ]
+    },
+    {
+      "id": "web-1750d024c64962a5e926",
+      "name": "OpenCode",
+      "website": "https://opencode.ai/",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "neutral",
+      "loginRequired": false,
+      "bestFor": [
+        "coding",
+        "debugging",
+        "research"
+      ]
+    },
+    {
+      "id": "web-1bef94223e90ea5ee6db",
+      "name": "Tinfoil",
+      "website": "https://tinfoil.sh/",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "friendly",
+      "loginRequired": true,
+      "bestFor": [
+        "private conversation",
+        "research",
+        "coding"
+      ]
+    },
+    {
+      "id": "web-30a52789a10bc31ff0b8",
+      "name": "Augure Chat",
+      "website": "https://chat.augureai.ca/",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "friendly",
+      "loginRequired": true,
+      "bestFor": [
+        "writing",
+        "coding",
+        "research"
+      ]
+    },
+    {
+      "id": "web-d7803c1b495bf5b09106",
+      "name": "Amália",
+      "website": "https://amalia.layerx.xyz/",
+      "category": "chatbot",
+      "pricing": "free",
+      "privacy": "neutral",
+      "loginRequired": true,
+      "bestFor": [
+        "conversation",
+        "research",
+        "writing"
+      ]
+    },
+    {
+      "id": "web-0c5a2fdb737c893f3e02",
+      "name": "DarkGPT",
+      "website": "https://darkgpt.chat/",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "neutral",
+      "loginRequired": true,
+      "bestFor": [
+        "cybersecurity",
+        "coding",
+        "research"
+      ]
+    },
+    {
+      "id": "web-ae7c46b69a4a237e1bb5",
+      "name": "Nastia",
+      "website": "https://www.nastia.ai/",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "friendly",
+      "loginRequired": false,
+      "bestFor": [
+        "conversation",
+        "roleplay",
+        "image generation"
+      ]
+    },
+    {
+      "id": "web-5955a0d56970c3766e4e",
+      "name": "Dolphin Chat",
+      "website": "https://chat.dphn.ai/",
+      "category": "chatbot",
+      "pricing": "free",
+      "privacy": "neutral",
+      "loginRequired": false,
+      "bestFor": [
+        "conversation",
+        "coding",
+        "research"
+      ]
+    },
+    {
+      "id": "web-d1755d1837242443619b",
+      "name": "Uncensored Chat",
+      "website": "https://uncensored.chat/",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "friendly",
+      "loginRequired": true,
+      "bestFor": [
+        "conversation",
+        "roleplay",
+        "creative writing"
+      ]
+    },
+    {
+      "id": "web-c394267c4ecefebb95db",
+      "name": "Unlimited AI Chat",
+      "website": "https://app.unlimitedai.chat/",
+      "category": "chatbot",
+      "pricing": "free",
+      "privacy": "neutral",
+      "loginRequired": false,
+      "bestFor": [
+        "conversation",
+        "roleplay",
+        "creative writing"
+      ]
+    },
+    {
+      "id": "web-887a1188eb368b2c608d",
+      "name": "Amazônia IA",
+      "website": "https://amazoniaia.com.br/",
+      "category": "chatbot",
+      "pricing": "freemium",
+      "privacy": "friendly",
+      "loginRequired": true,
+      "bestFor": [
+        "conversation",
+        "research",
+        "writing"
+      ]
+    },
+    {
+      "id": "web-d03358c27d57e6f08c04",
+      "name": "Sonauto",
+      "website": "https://sonauto.ai/",
+      "category": "music generator",
+      "pricing": "free",
+      "privacy": "neutral",
+      "loginRequired": true,
+      "bestFor": [
+        "music creation",
+        "song generation",
+        "lyrics to music"
+      ]
+    },
+    {
+      "id": "web-b28e4f9f0b1d82f3b745",
+      "name": "Suno",
+      "website": "https://www.suno.com/",
+      "category": "music generator",
+      "pricing": "freemium",
+      "privacy": "neutral",
+      "loginRequired": true,
+      "bestFor": [
+        "music creation",
+        "songwriting",
+        "audio production"
+      ]
+    },
+    {
+      "id": "web-64d40e60a49454accac8",
+      "name": "Wondera",
+      "website": "https://www.wondera.ai/",
+      "category": "music generator",
+      "pricing": "freemium",
+      "privacy": "neutral",
+      "loginRequired": true,
+      "bestFor": [
+        "music creation",
+        "remixing",
+        "voice cloning"
+      ]
+    },
+    {
+      "id": "web-e9b36562b695c47cc7fc",
+      "name": "ElevenLabs",
+      "website": "https://elevenlabs.io/",
+      "category": "voice generator",
+      "pricing": "freemium",
+      "privacy": "neutral",
+      "loginRequired": true,
+      "bestFor": [
+        "voiceovers",
+        "audiobooks",
+        "podcasts"
+      ]
+    },
+    {
+      "id": "web-78f9433aba82e1b5907c",
+      "name": "2Short AI",
+      "website": "https://app.2short.ai/",
+      "category": "video generator",
+      "pricing": "freemium",
+      "privacy": "neutral",
+      "loginRequired": true,
+      "bestFor": [
+        "video editing",
+        "content repurposing",
+        "social media marketing"
+      ]
+    },
+    {
+      "id": "web-04fff52d71f75f40bc48",
+      "name": "Litero AI",
+      "website": "https://litero.ai/",
+      "category": "writing helper",
+      "pricing": "freemium",
+      "privacy": "friendly",
+      "loginRequired": true,
+      "bestFor": [
+        "academic writing",
+        "research papers",
+        "essays"
+      ]
+    },
+    {
+      "id": "web-8b720f1057077e305e61",
+      "name": "Command Code",
+      "website": "https://commandcode.ai/",
+      "category": "writing helper",
+      "pricing": "freemium",
+      "privacy": "friendly",
+      "loginRequired": true,
+      "bestFor": [
+        "coding",
+        "software development",
+        "code refactoring"
+      ]
+    },
+    {
+      "id": "web-9170dc2c788b944ab5c4",
+      "name": "Prompt Optimizer",
+      "website": "https://prompt.always200.com/",
+      "category": "writing helper",
+      "pricing": "freemium",
+      "privacy": "friendly",
+      "loginRequired": false,
+      "bestFor": [
+        "prompt engineering",
+        "writing",
+        "research"
+      ]
+    },
+    {
+      "id": "web-d376d3e96874bf7ff34d",
+      "name": "Scira AI",
+      "website": "https://scira.ai/",
+      "category": "research assistant",
+      "pricing": "freemium",
+      "privacy": "neutral",
+      "loginRequired": true,
+      "bestFor": [
+        "research",
+        "web search",
+        "academic analysis"
+      ]
+    },
+    {
+      "id": "web-128bffda83dd76789593",
+      "name": "NotebookLM",
+      "website": "https://notebooklm.google.com/",
+      "category": "research assistant",
+      "pricing": "freemium",
+      "privacy": "neutral",
+      "loginRequired": true,
+      "bestFor": [
+        "research",
+        "summarization",
+        "study aids"
+      ]
+    },
+    {
+      "id": "web-21ca9a5d41e04d373045",
+      "name": "DeepWiki",
+      "website": "https://deepwiki.com/",
+      "category": "research assistant",
+      "pricing": "free",
+      "privacy": "friendly",
+      "loginRequired": false,
+      "bestFor": [
+        "codebase understanding",
+        "research",
+        "documentation"
+      ]
+    },
+    {
+      "id": "web-e3f77d29f177fb89fca5",
+      "name": "Ask Red Hat",
+      "website": "https://access.redhat.com/ask",
+      "category": "research assistant",
+      "pricing": "freemium",
+      "privacy": "neutral",
+      "loginRequired": true,
+      "bestFor": [
+        "troubleshooting",
+        "research",
+        "documentation"
+      ]
+    },
+    {
+      "id": "web-a5edece327dd70b2f13b",
+      "name": "MathGPT Pro",
+      "website": "https://www.mathgptpro.com/",
+      "category": "research assistant",
+      "pricing": "freemium",
+      "privacy": "neutral",
+      "loginRequired": false,
+      "bestFor": [
+        "math problem solving",
+        "homework help",
+        "tutoring"
+      ]
+    },
+    {
+      "id": "web-b92a6d4fcc03997aaa14",
+      "name": "Blackbox CLI",
+      "website": "https://www.blackbox.ai/cli",
+      "category": "research assistant",
+      "pricing": "freemium",
+      "privacy": "neutral",
+      "loginRequired": true,
+      "bestFor": [
+        "coding",
+        "debugging",
+        "research"
+      ]
+    },
+    {
+      "id": "web-eb82b82047bab9220ed3",
+      "name": "Sakana Fugu",
+      "website": "https://sakana.ai/fugu/",
+      "category": "research assistant",
+      "pricing": "paid",
+      "privacy": "neutral",
+      "loginRequired": true,
+      "bestFor": [
+        "coding",
+        "research",
+        "cybersecurity"
+      ]
+    },
+    {
+      "id": "web-ec95962d81433fd5ea92",
+      "name": "DeepL Translator",
+      "website": "https://www.deepl.com/en/translator",
+      "category": "translator",
+      "pricing": "freemium",
+      "privacy": "neutral",
+      "loginRequired": false,
+      "bestFor": [
+        "translation",
+        "document translation",
+        "professional writing"
+      ]
+    },
+    {
+      "id": "web-804234a972d777a76bcd",
+      "name": "Maestra Live Translate",
+      "website": "https://live.maestra.ai/",
+      "category": "translator",
+      "pricing": "freemium",
+      "privacy": "neutral",
+      "loginRequired": false,
+      "bestFor": [
+        "live translation",
+        "captioning",
+        "interpretation"
+      ]
+    },
+    {
+      "id": "web-936b7418502db4c2e9bd",
+      "name": "Eraser",
+      "website": "https://www.eraser.io/",
+      "category": "presentation maker",
+      "pricing": "freemium",
+      "privacy": "neutral",
+      "loginRequired": true,
+      "bestFor": [
+        "technical diagrams",
+        "system architecture",
+        "documentation"
+      ]
+    },
+    {
+      "id": "web-2db75d127a67c24c1fd3",
+      "name": "WebSim AI",
+      "website": "https://websim.ai/",
+      "category": "presentation maker",
+      "pricing": "freemium",
+      "privacy": "neutral",
+      "loginRequired": true,
+      "bestFor": [
+        "website prototyping",
+        "interactive games",
+        "web simulations"
+      ]
+    },
+    {
+      "id": "web-b1f7c5aa534146582161",
+      "name": "Gamma",
+      "website": "https://gamma.app/",
+      "category": "presentation maker",
+      "pricing": "freemium",
+      "privacy": "neutral",
+      "loginRequired": true,
+      "bestFor": [
+        "presentation maker",
+        "website builder",
+        "document creation"
+      ]
+    },
+    {
+      "id": "web-9734f956062f971778b0",
+      "name": "AI Face Swap",
+      "website": "https://aifaceswap.io/",
+      "category": "image generator",
+      "pricing": "free",
+      "privacy": "friendly",
+      "loginRequired": false,
+      "bestFor": [
+        "image generation",
+        "photo editing",
+        "fun memes"
+      ]
+    },
+    {
+      "id": "web-e773fd6099b9410db925",
+      "name": "GPT Image 2",
+      "website": "https://gptimage2.asia/",
+      "category": "image generator",
+      "pricing": "freemium",
+      "privacy": "neutral",
+      "loginRequired": true,
+      "bestFor": [
+        "image generation",
+        "photo editing",
+        "marketing visuals"
+      ]
+    },
+    {
+      "id": "web-84fc197f6d24760d7197",
+      "name": "Nano Banana 2",
+      "website": "https://nano-banana2.com/",
+      "category": "image generator",
+      "pricing": "freemium",
+      "privacy": "neutral",
+      "loginRequired": true,
+      "bestFor": [
+        "image generation",
+        "advertising",
+        "storyboarding"
+      ]
+    },
+    {
+      "id": "web-29caf72fdf612289fd28",
+      "name": "Musely.ai",
+      "website": "https://musely.ai/",
+      "category": "many in one",
+      "pricing": "freemium",
+      "privacy": "neutral",
+      "loginRequired": true,
+      "bestFor": [
+        "writing",
+        "image generation",
+        "music generation"
+      ]
+    },
+    {
+      "id": "web-aaf6da4284bd2ca3a11b",
+      "name": "Newly",
+      "website": "https://newly.app/",
+      "category": "many in one",
+      "pricing": "freemium",
+      "privacy": "neutral",
+      "loginRequired": true,
+      "bestFor": [
+        "app development",
+        "prototyping",
+        "mobile app creation"
+      ]
+    },
+    {
+      "id": "web-378e785d30837e146f0d",
+      "name": "Google Labs",
+      "website": "https://labs.google/",
+      "category": "many in one",
+      "pricing": "freemium",
+      "privacy": "avoid",
+      "loginRequired": true,
+      "bestFor": [
+        "experimentation",
+        "research",
+        "creative projects"
+      ]
+    },
+    {
+      "id": "web-7f6638380308b5035d29",
+      "name": "Freebuff",
+      "website": "https://freebuff.com/",
+      "category": "many in one",
+      "pricing": "free",
+      "privacy": "neutral",
+      "loginRequired": true,
+      "bestFor": [
+        "coding",
+        "debugging",
+        "app development"
+      ]
+    },
+    {
+      "id": "chatgpt-translate",
+      "category": "translator",
+      "name": "ChatGPT Translate",
+      "website": "https://chatgpt.com/translate",
+      "pricing": "freemium",
+      "privacy": "neutral",
+      "bestFor": [
+        "translation",
+        "language learning",
+        "professional communication"
+      ],
+      "loginRequired": true
+    }
+  ]
+}

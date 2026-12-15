@@ -1,0 +1,263 @@
+{
+  "chatgpt.com": {
+    "primary": [
+      "chatgpt.com"
+    ],
+    "internal": [
+      "chatgpt.com",
+      "auth.openai.com",
+      "auth0.openai.com",
+      "challenges.cloudflare.com",
+      "arkoselabs.com"
+    ]
+  },
+  "gemini.google.com": {
+    "primary": [
+      "gemini.google.com"
+    ],
+    "internal": [
+      "gemini.google.com",
+      "accounts.google.com",
+      "myaccount.google.com"
+    ]
+  },
+  "grok.com": {
+    "primary": [
+      "grok.com"
+    ],
+    "internal": [
+      "grok.com",
+      "x.com",
+      "twitter.com",
+      "login.x.com"
+    ]
+  },
+  "claude.ai": {
+    "primary": [
+      "claude.ai"
+    ],
+    "internal": [
+      "claude.ai",
+      "auth.anthropic.com",
+      "accounts.google.com",
+      "appleid.apple.com"
+    ]
+  },
+  "chat.deepseek.com": {
+    "primary": [
+      "chat.deepseek.com"
+    ],
+    "internal": [
+      "chat.deepseek.com",
+      "passport.deepseek.com"
+    ]
+  },
+  "www.perplexity.ai": {
+    "primary": [
+      "perplexity.ai"
+    ],
+    "internal": [
+      "perplexity.ai",
+      "auth.perplexity.ai"
+    ]
+  },
+  "chat.qwen.ai": {
+    "primary": [
+      "chat.qwen.ai"
+    ],
+    "internal": [
+      "chat.qwen.ai",
+      "passport.alibaba.com",
+      "account.alibabacloud.com"
+    ]
+  },
+  "www.cycleai.ai": {
+    "primary": [
+      "cycleai.ai"
+    ],
+    "internal": [
+      "cycleai.ai",
+      "accounts.google.com"
+    ]
+  },
+  "janitorai.com": {
+    "primary": [
+      "janitorai.com"
+    ],
+    "internal": [
+      "janitorai.com",
+      "accounts.google.com",
+      "discord.com"
+    ]
+  },
+  "character.ai": {
+    "primary": [
+      "character.ai"
+    ],
+    "internal": [
+      "character.ai",
+      "accounts.google.com",
+      "appleid.apple.com"
+    ]
+  },
+  "aidungeon.com": {
+    "primary": [
+      "aidungeon.com"
+    ],
+    "internal": [
+      "aidungeon.com",
+      "accounts.google.com"
+    ]
+  },
+  "dreamgen.com": {
+    "primary": [
+      "dreamgen.com"
+    ],
+    "internal": [
+      "dreamgen.com",
+      "accounts.google.com"
+    ]
+  },
+  "www.joyland.ai": {
+    "primary": [
+      "joyland.ai"
+    ],
+    "internal": [
+      "joyland.ai",
+      "accounts.google.com"
+    ]
+  },
+  "www.sakura.fm": {
+    "primary": [
+      "sakura.fm"
+    ],
+    "internal": [
+      "sakura.fm",
+      "accounts.google.com"
+    ]
+  },
+  "spicychat.ai": {
+    "primary": [
+      "spicychat.ai"
+    ],
+    "internal": [
+      "spicychat.ai",
+      "accounts.google.com"
+    ]
+  },
+  "chat.crushon.ai": {
+    "primary": [
+      "crushon.ai"
+    ],
+    "internal": [
+      "crushon.ai",
+      "accounts.google.com"
+    ]
+  },
+  "chub.ai": {
+    "primary": [
+      "chub.ai"
+    ],
+    "internal": [
+      "chub.ai",
+      "accounts.google.com"
+    ]
+  },
+  "www.polybuzz.ai": {
+    "primary": [
+      "polybuzz.ai"
+    ],
+    "internal": [
+      "polybuzz.ai",
+      "accounts.google.com"
+    ]
+  },
+  "www.talkie-ai.com": {
+    "primary": [
+      "talkie-ai.com"
+    ],
+    "internal": [
+      "talkie-ai.com",
+      "accounts.google.com"
+    ]
+  },
+  "chai.ai": {
+    "primary": [
+      "chai.ai"
+    ],
+    "internal": [
+      "chai.ai",
+      "accounts.google.com"
+    ]
+  },
+  "emochi.com": {
+    "primary": [
+      "emochi.com"
+    ],
+    "internal": [
+      "emochi.com",
+      "accounts.google.com"
+    ]
+  },
+  "perchance.org": {
+    "primary": [
+      "perchance.org"
+    ],
+    "internal": [
+      "perchance.org"
+    ]
+  },
+  "novelai.net": {
+    "primary": [
+      "novelai.net"
+    ],
+    "internal": [
+      "novelai.net"
+    ]
+  },
+  "kindroid.ai": {
+    "primary": [
+      "kindroid.ai"
+    ],
+    "internal": [
+      "kindroid.ai",
+      "accounts.google.com"
+    ]
+  },
+  "nomi.ai": {
+    "primary": [
+      "nomi.ai"
+    ],
+    "internal": [
+      "nomi.ai",
+      "accounts.google.com"
+    ]
+  },
+  "replika.com": {
+    "primary": [
+      "replika.com"
+    ],
+    "internal": [
+      "replika.com",
+      "accounts.google.com"
+    ]
+  },
+  "candy.ai": {
+    "primary": [
+      "candy.ai"
+    ],
+    "internal": [
+      "candy.ai",
+      "accounts.google.com"
+    ]
+  },
+  "ourdream.ai": {
+    "primary": [
+      "ourdream.ai"
+    ],
+    "internal": [
+      "ourdream.ai",
+      "accounts.google.com"
+    ]
+  }
+}

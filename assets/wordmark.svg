@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="520" viewBox="0 0 1800 520">
+  <defs>
+    <linearGradient id="textGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#79E8FA"/>
+      <stop offset=".52" stop-color="#8CBDFE"/>
+      <stop offset="1" stop-color="#B69BFF"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(40 28) scale(.45)">
+    <rect x="28" y="28" width="968" height="968" rx="238" fill="#10182F"/>
+    <rect x="29" y="29" width="966" height="966" rx="237" fill="none" stroke="#9CB8FF" stroke-opacity=".2" stroke-width="3"/>
+    <g fill="none" stroke="url(#textGrad)" stroke-width="30" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M204 350 H310 Q374 350 374 414 V463 Q374 512 432 512"/>
+      <path d="M204 512 H432"/>
+      <path d="M204 674 H310 Q374 674 374 610 V561 Q374 512 432 512"/>
+      <path d="M592 512 H650 Q708 512 708 463 V414 Q708 350 772 350 H820"/>
+      <path d="M592 512 H820"/>
+      <path d="M592 512 H650 Q708 512 708 561 V610 Q708 674 772 674 H820"/>
+    </g>
+    <g fill="#DDFBFF" stroke="#75DDF8" stroke-width="8">
+      <circle cx="204" cy="350" r="23"/><circle cx="204" cy="512" r="23"/><circle cx="204" cy="674" r="23"/>
+      <circle cx="820" cy="350" r="23"/><circle cx="820" cy="512" r="23"/><circle cx="820" cy="674" r="23"/>
+    </g>
+    <rect x="400" y="400" width="224" height="224" rx="62" transform="rotate(45 512 512)" fill="#17264B" stroke="url(#textGrad)" stroke-width="16"/>
+    <path d="M512 452 C523 488 536 501 572 512 C536 523 523 536 512 572 C501 536 488 523 452 512 C488 501 501 488 512 452Z" fill="#F2FDFF"/>
+    <circle cx="512" cy="512" r="13" fill="#79E7FF"/>
+  </g>
+  <text x="520" y="238" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="118" font-weight="760" letter-spacing="2" fill="#F4F7FF">AI</text>
+  <text x="690" y="238" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="118" font-weight="760" letter-spacing="2" fill="url(#textGrad)">SWITCHBOARD</text>
+  <text x="526" y="330" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="36" font-weight="550" letter-spacing="10" fill="#8FA2C7">CONNECT · CHOOSE · CREATE</text>
+</svg>

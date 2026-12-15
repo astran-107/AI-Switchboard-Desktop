@@ -1,2 +1,4 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+# Use the same text endings on Windows and GitHub runners.
+* text=auto eol=lf
+*.ico binary
+*.png binary

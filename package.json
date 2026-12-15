@@ -1,0 +1,95 @@
+{
+  "name": "ai-switchboard-electron",
+  "productName": "AI Switchboard",
+  "author": "AI Switchboard contributors",
+  "version": "0.7.2",
+  "description": "AI workspace for Windows and Linux with a unified service library.",
+  "private": true,
+  "main": "dist-electron/electron/main.js",
+  "dependencies": {
+    "@ghostery/adblocker": "2.20.3",
+    "decode-ico": "0.4.1",
+    "ipaddr.js": "2.5.0",
+    "parse5": "7.3.0",
+    "sharp": "0.35.6",
+    "tldts-experimental": "7.6.4"
+  },
+  "scripts": {
+    "dev": "concurrently -k \"npm:dev:ui\" \"npm:dev:electron\"",
+    "dev:ui": "vite --host 127.0.0.1 --port 5173 --strictPort",
+    "dev:electron": "wait-on --timeout 30000 http://127.0.0.1:5173 && npm run build:main && electron . --switchboard-dev",
+    "build:main": "tsc -p tsconfig.main.json",
+    "build:ui": "vite build --configLoader native",
+    "build": "npm run check && npm run build:main && npm run test:runtime-safety && npm run test:workspace && npm run test:icons && npm run test:protection && npm run build:ui",
+    "check": "svelte-check --tsconfig ./tsconfig.json && tsc -p tsconfig.main.json --noEmit",
+    "lint": "tsc -p tsconfig.main.json --noEmit --noUnusedLocals --noUnusedParameters",
+    "start": "electron .",
+    "package:portable": "npm run build && electron-builder --win --x64 --dir --publish never",
+    "test:runtime-safety": "node scripts/test-runtime-safety.mjs",
+    "test:electron-runtime": "node scripts/test-electron-runtime.cjs",
+    "test:icons": "node --test scripts/test-website-icons.cjs",
+    "test:protection": "node --test scripts/test-protection.cjs",
+    "test:workspace": "node --test scripts/test-workspace.cjs scripts/test-catalog.cjs",
+    "package:appimage": "npm run build && electron-builder --linux AppImage --x64 --publish never"
+  },
+  "devDependencies": {
+    "@sveltejs/vite-plugin-svelte": "5.1.1",
+    "@types/node": "24.10.0",
+    "concurrently": "9.2.5",
+    "electron": "45.5.0",
+    "electron-builder": "26.18.0",
+    "svelte": "5.57.1",
+    "svelte-check": "4.2.1",
+    "typescript": "5.9.3",
+    "vite": "6.4.6",
+    "wait-on": "8.0.4"
+  },
+  "build": {
+    "appId": "com.aiswitchboard.desktop",
+    "productName": "AI Switchboard",
+    "asar": true,
+    "directories": {
+      "output": "release",
+      "buildResources": "assets"
+    },
+    "files": [
+      "dist-ui/**/*",
+      "dist-electron/**/*",
+      "assets/icon.ico",
+      "assets/icon.png",
+      "assets/CATALOG-LICENSE.txt",
+      "!**/*.{map,ts,mts,cts}",
+      "package.json"
+    ],
+    "win": {
+      "icon": "assets/icon.ico",
+      "target": [
+        {
+          "target": "dir",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "artifactName": "AI-Switchboard-${version}-${arch}.${ext}"
+    },
+    "linux": {
+      "target": [
+        {
+          "target": "AppImage",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "assets/icon.png",
+      "category": "Office",
+      "executableArgs": [],
+      "executableName": "ai-switchboard",
+      "artifactName": "AI-Switchboard-${version}-Linux-${arch}.${ext}"
+    }
+  },
+  "overrides": {
+    "tar": "8.1.3"
+  }
+}
